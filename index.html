@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zombie Clicker Defense | Indie Game Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-skull-crossbones"></i> Zombie Clicker Defense</h1>
+            <p class="subtitle">An Indie Game Prototype by [Your Name]</p>
+        </header>
+
+        <div class="game-area">
+            <div class="game-info">
+                <div class="score-display">
+                    <span class="label">SCORE:</span>
+                    <span id="score">0</span>
+                </div>
+                <div class="lives-display">
+                    <span class="label">LIVES:</span>
+                    <span id="lives">10</span>
+                </div>
+                <div class="level-display">
+                    <span class="label">LEVEL:</span>
+                    <span id="level">1</span>
+                </div>
+                <div class="timer-display">
+                    <span class="label">TIME:</span>
+                    <span id="timer">60</span>
+                </div>
+            </div>
+
+            <div class="instructions">
+                <h3><i class="fas fa-gamepad"></i> How to Play</h3>
+                <p>Click on zombies to eliminate them before they reach your base!</p>
+                <p>Each zombie gives +10 points. If a zombie reaches the left side, you lose 1 life.</p>
+                <p>Complete each level by surviving 60 seconds with at least 1 life remaining.</p>
+            </div>
+
+            <canvas id="gameCanvas" width="800" height="500"></canvas>
+
+            <div class="controls">
+                <button id="startBtn" class="btn btn-start">
+                    <i class="fas fa-play"></i> Start Game
+                </button>
+                <button id="restartBtn" class="btn btn-restart">
+                    <i class="fas fa-redo"></i> Restart Game
+                </button>
+                <button id="pauseBtn" class="btn btn-pause">
+                    <i class="fas fa-pause"></i> Pause
+                </button>
+                <div class="difficulty">
+                    <span>Difficulty:</span>
+                    <select id="difficulty">
+                        <option value="easy">Easy</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="hard">Hard</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="game-status" id="gameStatus">
+                <p>Click "Start Game" to begin your zombie defense!</p>
+            </div>
+        </div>
+
+        <div class="features">
+            <h3><i class="fas fa-star"></i> Game Features</h3>
+            <div class="feature-list">
+                <div class="feature">
+                    <i class="fas fa-mouse-pointer"></i>
+                    <h4>Click Mechanics</h4>
+                    <p>Simple click-to-eliminate gameplay</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-chart-line"></i>
+                    <h4>Progressive Difficulty</h4>
+                    <p>Zombies get faster each level</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-crown"></i>
+                    <h4>High Score System</h4>
+                    <p>Local storage saves your best score</p>
+                </div>
+                <div class="feature">
+                    <i class="fas fa-random"></i>
+                    <h4>Random Spawning</h4>
+                    <p>Zombies appear at random positions</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="reflection">
+            <h3><i class="fas fa-lightbulb"></i> Developer Reflection</h3>
+            <p>This game taught me about game loops, collision detection, and event handling in JavaScript. I'm proud of implementing the progressive difficulty system. If I had more time, I'd add power-ups and different zombie types.</p>
+            <p><strong>Live Demo:</strong> <a href="#" id="demoLink">[Your Deployment Link Here]</a></p>
+        </div>
+
+        <footer>
+            <p>Created as part of Kalvium's Indie Game Development Project | © 2024</p>
+        </footer>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
